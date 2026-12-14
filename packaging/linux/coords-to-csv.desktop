@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Coordinates TXT to CSV
+Name[ru]=Координаты TXT в CSV
+GenericName=Coordinate converter
+GenericName[ru]=Преобразователь координат
+Comment=Convert a text file of coordinates into a CSV table
+Comment[ru]=Преобразует текстовый файл координат в таблицу CSV
+Exec=coords-to-csv
+Icon=coords-to-csv
+Terminal=false
+Categories=Utility;Science;Geography;
+Keywords=coordinates;csv;txt;convert;
+Keywords[ru]=координаты;csv;txt;конвертер;
