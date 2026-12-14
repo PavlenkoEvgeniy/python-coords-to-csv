@@ -1,0 +1,17 @@
+.idea/
+.venv/
+venv/
+build/
+dist/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+/CoordsToCsv*.spec
+*.deb
+*.rpm
+*.dmg
